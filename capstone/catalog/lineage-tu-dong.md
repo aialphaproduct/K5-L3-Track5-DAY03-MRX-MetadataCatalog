@@ -27,6 +27,4 @@ flowchart LR
 
 ## So với lineage vẽ tay
 
-> Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
-
--
+Lineage tự động không có cạnh `su_kien_ung_dung → chuyen_di`. Bảng `chuyen_di` được tạo ngoài pipeline SQL (do đội ứng dụng đặt xe), nên không có file `.sql` nào trong `du-lieu/sql/` khai báo cạnh đó. Công cụ chỉ đọc SQL — bất kỳ bước nào xảy ra bên ngoài SQL đều vô hình với nó. Đây là lý do lineage tự động luôn thiếu những cạnh nguồn gốc nằm ở hệ thống upstream.
