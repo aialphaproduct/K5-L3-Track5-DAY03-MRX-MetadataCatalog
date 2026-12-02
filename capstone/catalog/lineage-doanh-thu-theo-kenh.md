@@ -17,14 +17,14 @@ flowchart LR
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
-| 1 | su_kien_ung_dung | Ghi sự kiện đặt, nhận, kết thúc, hủy chuyến | Không trực tiếp | |
-| 2 | chuyen_di | Gộp sự kiện thành một dòng mỗi chuyến, gắn giá cước và kênh | Có — lọc trang_thai và ket_thuc_luc | |
-| 3 | thanh_toan | Số tiền thu thật, kênh bán, đơn vị tiền | Có — don_vi khác VND làm sai tổng | |
-| 4 | stg_chuyen_di | Lọc giữ chuyến hoàn thành (`trang_thai = 'hoan_thanh'`) | Có — điều kiện lọc xác định "chuyến hoàn thành" | |
-| 5 | stg_thanh_toan | Lọc giữ thanh toán thành công | Có — điều kiện lọc xác định thanh toán nào được tính | |
-| 6 | doanh_thu_theo_kenh | Ghép chuyến với thanh toán, `SUM(so_tien)` theo kênh và ngày | **Có — bước này không quy đổi don_vi; đây là nơi lỗi đơn vị tiền phát sinh** | |
-| 7 | dashboard_doanh_thu | Cộng theo tuần, tính % thay đổi so tuần trước | Có — phép tính % có thể khuếch đại lỗi từ bước 6 | |
-| 8 | phan_bo_ngan_sach | Tính tỷ lệ ngân sách Marketing theo doanh thu từng kênh | Có — doanh thu sai ở bước 6 kéo tỷ lệ ngân sách sai | |
+| 1 | su_kien_ung_dung | Ghi sự kiện đặt, nhận, kết thúc, hủy chuyến | Không trực tiếp | Trưởng đội ứng dụng đặt xe |
+| 2 | chuyen_di | Gộp sự kiện thành một dòng mỗi chuyến, gắn giá cước và kênh | Có — lọc trang_thai và ket_thuc_luc | Trưởng đội ứng dụng đặt xe, Steward dữ liệu chuyến đi |
+| 3 | thanh_toan | Số tiền thu thật, kênh bán, đơn vị tiền | Có — don_vi khác VND làm sai tổng | Trưởng khối Tài chính, Steward dữ liệu doanh thu |
+| 4 | stg_chuyen_di | Lọc giữ chuyến hoàn thành (`trang_thai = 'hoan_thanh'`) | Có — điều kiện lọc xác định "chuyến hoàn thành" | Trưởng nhóm Phân tích kinh doanh, Trưởng khối Vận hành |
+| 5 | stg_thanh_toan | Lọc giữ thanh toán thành công | Có — điều kiện lọc xác định thanh toán nào được tính | Trưởng nhóm Phân tích kinh doanh, Trưởng khối Tài chính |
+| 6 | doanh_thu_theo_kenh | Ghép chuyến với thanh toán, `SUM(so_tien)` theo kênh và ngày | **Có — bước này không quy đổi don_vi; đây là nơi lỗi đơn vị tiền phát sinh** | Trưởng nhóm Phân tích kinh doanh, Steward dữ liệu doanh thu, Trưởng Marketing |
+| 7 | dashboard_doanh_thu | Cộng theo tuần, tính % thay đổi so tuần trước | Có — phép tính % có thể khuếch đại lỗi từ bước 6 | Trưởng nhóm Phân tích kinh doanh, Ban điều hành, Trưởng Marketing |
+| 8 | phan_bo_ngan_sach | Tính tỷ lệ ngân sách Marketing theo doanh thu từng kênh | Có — doanh thu sai ở bước 6 kéo tỷ lệ ngân sách sai | Trưởng Marketing, Trưởng nhóm Phân tích kinh doanh |
 
 ## Phân tích tác động
 
