@@ -45,7 +45,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dungtran16042003-afk
 
-- **Phần tôi đã đóng góp** — Tôi giữ vai quan sát viên, chấm phiếu quan sát theo yêu cầu, dẫn ca 2, và chuẩn bị phần demo lineage cho nhóm.
-- **Điều tôi học được** — Quan sát giúp tôi thấy rõ chỗ nhóm hay bỏ sót. Lineage tự động nhanh hơn tay, nhưng người đọc vẫn phải kiểm tra bước kết nối có thật đúng không.
+- **Phần tôi đã đóng góp** — Tôi trình bày Ca 1, ghi Ca 2 vào `ngay-03/ca-2-lineage.md` và dẫn Ca 3. Tôi chốt hợp đồng `chuyen_di` (owner, ý nghĩa `gia_cuoc_vnd`, ba quy tắc chất lượng có ngưỡng là số, kênh báo và người duyệt thay đổi), đồng thời làm quan sát viên: chấm phiếu theo năm tiêu chí và chỉ ra hai chỗ còn thiếu bằng chứng ở thuật ngữ và lineage.
+- **Điều tôi học được** — Hợp đồng của một bảng không chặn được lỗi phát sinh ở bảng khác: lỗi 18% nằm ở `thanh_toan.don_vi`, còn `chuyen_di` đúng 100%, nên mỗi bảng cần hợp đồng riêng. Khi kết luận một mức giảm là dao động thật, tôi cần bằng chứng khẳng định (số chuyến giảm cùng chiều) chứ không chỉ nói "không thấy lỗi".
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
