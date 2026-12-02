@@ -40,8 +40,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Thanhnt-da
 
-- **Phần tôi đã đóng góp** — Tôi xây dựng bản ghi chuẩn (golden record) cho các thực thể bị trùng, vẽ sơ đồ lineage bằng tay cho pipeline demo, và đóng vai ghi phiếu kiểm tra nhanh trong ca 1.
-- **Điều tôi học được** — Vẽ lineage tay giúp tôi hiểu rõ từng bước dữ liệu đi qua. Khi có bản ghi trùng, tôi phải đối chiếu nguồn gốc trước khi quyết định bản nào giữ lại.
+- **Phần tôi đã đóng góp** — (1) Catalog (issue #3): rà 11 dòng, đổi owner của 6 bộ dữ liệu từ tên đội/hệ thống sang chức danh nghiệp vụ theo ý nghĩa dữ liệu (Vận hành cho dữ liệu chuyến đi, Tài chính cho thanh toán đến dashboard doanh thu, Marketing cho phân bổ ngân sách), chỉnh steward của stg_chuyen_di cho khớp. (2) Lineage vẽ tay doanh thu theo kênh: cập nhật cột "ai phải được báo" cho 8 bước theo quy tắc owner + bên dùng + owner phía sau, đánh dấu bước su_kien_ung_dung → chuyen_di nằm ngoài SQL (lineage.py không thấy), điền người phải được báo trước khi thanh_toan đổi. (3) Golden record tài xế: chọn owner/steward, viết quy tắc chọn nguồn cho 4 trường (tài khoản nhận tiền phải qua khớp tên và OTP) và quy tắc gộp mã -B.
+- **Điều tôi học được** — Người mà quản lý bảng sẽ là owner của dữ liệu liên kết đến bảng đó, và là người định nghĩa khái niệm đó, những người quản lý hoặc tiếp theo trong linage sử dụng bảng đó là người được thông báo khi có thay đổi. Những thông tin quan trọng liên quan đến tiền: như STK, cần phải chắc và có những phương pháp kiểm tra 2 factor, OTP để tránh chuyển tiền nhầm, không sửa được.
 
 ### @dungtran16042003-afk
 
