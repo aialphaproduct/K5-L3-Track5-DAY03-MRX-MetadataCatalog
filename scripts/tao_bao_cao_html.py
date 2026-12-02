@@ -78,7 +78,7 @@ def main() -> int:
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Ket qua pipeline CaseCo</title>
+<title>K&#7871;t qu&#7843; pipeline CaseCo</title>
 <style>
   body{{font-family:'Segoe UI',system-ui,sans-serif;background:#06080f;color:#f1f5f9;max-width:980px;margin:0 auto;padding:28px 20px}}
   h1{{font-size:22px;margin:0 0 4px}}
@@ -114,29 +114,29 @@ def main() -> int:
 </style>
 </head>
 <body>
-<h1>Ket qua pipeline CaseCo</h1>
-<p>Sinh tu <code>caseco.sqlite</code> boi <code>scripts/tao_bao_cao_html.py</code>. Dong do mau la tuan co loi don vi.</p>
+<h1>K&#7871;t qu&#7843; pipeline CaseCo</h1>
+<p>Sinh t&#7915; <code>caseco.sqlite</code> b&#7903;i <code>scripts/tao_bao_cao_html.py</code>. D&ograve;ng &#273;&#7887; l&agrave; tu&#7847;n c&oacute; l&#7895;i &#273;&#417;n v&#7883;.</p>
 
-<h2>Doanh thu theo tuan</h2>
+<h2>Doanh thu theo tu&#7847;n</h2>
 <table>
-  <tr><th>Tuan</th><th>Ken</th><th>So chuyen</th><th>Doanh thu (VND)</th><th>So tuan truoc</th></tr>
+  <tr><th>Tu&#7847;n b&#7855;t &#273;&#7847;u</th><th>K&ecirc;nh</th><th>S&#7889; chuy&#7871;n</th><th>Doanh thu (VND)</th><th>So tu&#7847;n tr&#432;&#7899;c</th></tr>
 {tr_doanh}
 </table>
 
 <div class="verdict">
-  <div class="v grn">Giam that &mdash; dao dong thi truong<b>doanh_nghiep</b><span>Giam do don hang thuc te, don vi deu <code>VND</code>, khong bat thuong.</span></div>
-  <div class="v red">Giam gia &mdash; loi du lieu<b>doi_tac</b><span>Tuan co dong mau do: giao dich dung <code>don_vi='nghin_VND'</code>, so tien bi tinh nho hon 1.000 lan.</span></div>
+  <div class="v grn">Gi&#7843;m th&#7853;t &mdash; dao &#273;&#7897;ng th&#7883; tr&#432;&#7901;ng<b>doanh_nghiep</b><span>Gi&#7843;m do &#273;&#417;n h&agrave;ng th&#7921;c t&#7871;, &#273;&#417;n v&#7883; &#273;&#7873;u <code>VND</code>, kh&ocirc;ng b&#7845;t th&#432;&#7901;ng.</span></div>
+  <div class="v red">Gi&#7843;m gi&#7843; &mdash; l&#7895;i d&#7919; li&#7879;u<b>doi_tac</b><span>Tu&#7847;n c&oacute; d&ograve;ng m&agrave;u &#273;&#7887;: giao d&#7883;ch d&ugrave;ng <code>don_vi=&#39;nghin_VND&#39;</code>, s&#7889; ti&#7873;n b&#7883; t&iacute;nh nh&#7887; h&#417;n 1.000 l&#7847;n.</span></div>
 </div>
 
-<h2>Phan bo ngan sach Marketing</h2>
+<h2>Ph&acirc;n b&#7893; ng&acirc;n s&aacute;ch Marketing</h2>
 <table>
-  <tr><th>Tuan</th><th>Ken</th><th>Doanh thu (VND)</th><th>Ty le ngan sach</th></tr>
+  <tr><th>Tu&#7847;n</th><th>K&ecirc;nh</th><th>Doanh thu (VND)</th><th>T&#7927; l&#7879; ng&acirc;n s&aacute;ch</th></tr>
 {tr_ns}
 </table>
 
-<h2>Duong di du lieu (lineage) -- click vao tung o de xem chi tiet</h2>
+<h2>&#272;&#432;&#7901;ng &#273;i d&#7919; li&#7879;u (lineage) &mdash; click v&agrave;o t&#7915;ng &ocirc; &#273;&#7875; xem chi ti&#7871;t</h2>
 <div class="flow">
-  <div class="fn" onclick="show('d0')">thanh_toan<br><small>nguon</small></div><span class="fa">&#8594;</span>
+  <div class="fn" onclick="show('d0')">thanh_toan<br><small>ngu&#7891;n</small></div><span class="fa">&#8594;</span>
   <div class="fn" onclick="show('d1')">stg_thanh_toan</div><span class="fa">&#8594;</span>
   <div class="fn hot" onclick="show('d2')">doanh_thu_theo_kenh &#9888;</div><span class="fa">&#8594;</span>
   <div class="fn bad" onclick="show('d3')">dashboard_doanh_thu</div><span class="fa">&#8594;</span>
@@ -144,43 +144,43 @@ def main() -> int:
 </div>
 
 <div class="detail" id="d0">
-  <div class="dtag ok">OK -- nguon du lieu goc</div>
+  <div class="dtag ok">OK &mdash; ngu&#7891;n d&#7919; li&#7879;u g&#7889;c</div>
   <b>thanh_toan</b>
-  <p>Chua du lieu tho: moi chuyen xe co 1 ban ghi thanh toan. Co cot <code>so_tien</code> va <code>don_vi</code> (VND hoac nghin_VND). Bang nay khong tinh toan gi -- chi luu su kien.</p>
-  <p>Van de: 67 giao dich trong tuan 23/11 co <code>don_vi = 'nghin_VND'</code>. Day la nguon goc loi nhung loi chua phat hien o day.</p>
+  <p>Ch&#7913;a d&#7919; li&#7879;u th&ocirc;: m&#7895;i chuy&#7871;n xe c&oacute; 1 b&#7843;n ghi thanh to&aacute;n. C&oacute; c&#7897;t <code>so_tien</code> v&agrave; <code>don_vi</code> (VND ho&#7863;c nghin_VND). B&#7843;ng n&agrave;y kh&ocirc;ng t&iacute;nh to&aacute;n g&igrave; &mdash; ch&#7881; l&#432;u s&#7921; ki&#7879;n.</p>
+  <p>V&#7845;n &#273;&#7873;: 67 giao d&#7883;ch trong tu&#7847;n 23/11 c&oacute; <code>don_vi = &#39;nghin_VND&#39;</code>. &#272;&acirc;y l&agrave; ngu&#7891;n g&#7889;c l&#7895;i nh&#432;ng l&#7895;i ch&#432;a ph&aacute;t hi&#7879;n &#7903; &#273;&acirc;y.</p>
   <table><tr><th>chuyen_id</th><th>so_tien</th><th>don_vi</th><th>trang_thai</th></tr>
   <tr><td>CD004201</td><td>102</td><td class="bad-cell">nghin_VND &#9888;</td><td>thanh_cong</td></tr>
   <tr><td>CD004205</td><td>1.250.000</td><td>VND</td><td>thanh_cong</td></tr></table>
 </div>
 
 <div class="detail" id="d1">
-  <div class="dtag ok">OK -- buoc lam sach</div>
+  <div class="dtag ok">OK &mdash; b&#432;&#7899;c l&agrave;m s&#7841;ch</div>
   <b>stg_thanh_toan</b>
-  <p>Loc chi lay giao dich <code>thanh_cong</code>, loai <code>hoan_tien</code> trong 7 ngay. Khong tinh tong, khong quy doi don vi -- sao chep nguyen <code>so_tien</code> va <code>don_vi</code> tu thanh_toan.</p>
-  <p>Vi chi sao chep, so sai 102 (dang la 102.000) di qua buoc nay nguyen ven. Loi van chua lo.</p>
+  <p>L&#7885;c ch&#7881; l&#7845;y giao d&#7883;ch <code>thanh_cong</code>, lo&#7841;i <code>hoan_tien</code> trong 7 ng&agrave;y. Kh&ocirc;ng t&iacute;nh t&#7893;ng, kh&ocirc;ng quy &#273;&#7893;i &#273;&#417;n v&#7883; &mdash; sao ch&eacute;p nguy&ecirc;n <code>so_tien</code> v&agrave; <code>don_vi</code> t&#7915; thanh_toan.</p>
+  <p>V&igrave; ch&#7881; sao ch&eacute;p, s&#7889; sai 102 (&#273;ang l&agrave; 102.000) &#273;i qua b&#432;&#7899;c n&agrave;y nguy&ecirc;n v&#7865;n. L&#7895;i v&#7851;n ch&#432;a l&#7897;.</p>
 </div>
 
 <div class="detail" id="d2">
-  <div class="dtag err">LOI PHAT SINH TAI DAY</div>
+  <div class="dtag err">L&#7892;I PH&#193;T SINH T&#7840;I &#272;&#194;Y</div>
   <b>doanh_thu_theo_kenh</b>
-  <p>Day la buoc dau tien cong tong tien. File <code>du-lieu/sql/03_doanh_thu_theo_kenh.sql</code> viet:</p>
+  <p>&#272;&acirc;y l&agrave; b&#432;&#7899;c &#273;&#7847;u ti&ecirc;n c&#7897;ng t&#7893;ng ti&#7873;n. File <code>du-lieu/sql/03_doanh_thu_theo_kenh.sql</code> vi&#7871;t:</p>
   <pre>COALESCE(SUM(t.so_tien), 0) AS doanh_thu_vnd</pre>
-  <p>Cong thang <code>so_tien</code> cua moi hang ma khong nhin <code>don_vi</code>. So 102 (thuc ra 102.000) bi cong nhu so 102. Toan bo 67 giao dich sai gop vao lam doanh thu doi_tac tuan 23/11 thap gia 18,9%.</p>
-  <p>Sua: <code>SUM(CASE WHEN don_vi='nghin_VND' THEN so_tien*1000 ELSE so_tien END)</code></p>
+  <p>C&#7897;ng th&#7859;ng <code>so_tien</code> c&#7911;a m&#7885;i h&agrave;ng m&agrave; kh&ocirc;ng nh&igrave;n <code>don_vi</code>. S&#7889; 102 (th&#7921;c ra 102.000) b&#7883; c&#7897;ng nh&#432; s&#7889; 102. To&agrave;n b&#7897; 67 giao d&#7883;ch sai g&#7889;p v&agrave;o l&agrave;m doanh thu doi_tac tu&#7847;n 23/11 th&#7845;p gi&#7843; 18,9%.</p>
+  <p>S&#7917;a: <code>SUM(CASE WHEN don_vi=&#39;nghin_VND&#39; THEN so_tien*1000 ELSE so_tien END)</code></p>
 </div>
 
 <div class="detail" id="d3">
-  <div class="dtag err">BI ANH HUONG -- hien thi so sai</div>
+  <div class="dtag err">B&#7882; &#7842;NH H&#431;&#7897;NG &mdash; hi&#7875;n th&#7883; s&#7889; sai</div>
   <b>dashboard_doanh_thu</b>
-  <p>Doc so tong tu <code>doanh_thu_theo_kenh</code> de hien thi tren man hinh ban dieu hanh. Vi so dau vao da sai, dashboard hien thi doi_tac giam 18,9% trong khi thuc te khong giam.</p>
-  <p>Day la man hinh ban dieu hanh doc hang ngay de ra quyet dinh.</p>
+  <p>&#272;&#7885;c s&#7889; t&#7893;ng t&#7915; <code>doanh_thu_theo_kenh</code> &#273;&#7875; hi&#7875;n th&#7883; tr&ecirc;n m&agrave;n h&igrave;nh ban &#273;i&#7873;u h&agrave;nh. V&igrave; s&#7889; &#273;&#7847;u v&agrave;o &#273;&atilde; sai, dashboard hi&#7875;n th&#7883; doi_tac gi&#7843;m 18,9% trong khi th&#7921;c t&#7871; kh&ocirc;ng gi&#7843;m.</p>
+  <p>&#272;&acirc;y l&agrave; m&agrave;n h&igrave;nh ban &#273;i&#7873;u h&agrave;nh &#273;&#7885;c h&agrave;ng ng&agrave;y &#273;&#7875; ra quy&#7871;t &#273;&#7883;nh.</p>
 </div>
 
 <div class="detail" id="d4">
-  <div class="dtag err">BI ANH HUONG -- ngan sach sai</div>
+  <div class="dtag err">B&#7882; &#7842;NH H&#431;&#7897;NG &mdash; ng&acirc;n s&aacute;ch sai</div>
   <b>phan_bo_ngan_sach</b>
-  <p>Tinh ty le ngan sach Marketing tuan toi theo doanh thu tung kenh. Vi doanh thu doi_tac bi tinh thap gia, kenh nay duoc phan bo 21,4% ngan sach thay vi con so thuc cao hon.</p>
-  <p>Quyet dinh sai: Marketing co the cat ngan sach kenh doi_tac vi nghi no dang yeu, trong khi thuc ra no van tot.</p>
+  <p>T&iacute;nh t&#7927; l&#7879; ng&acirc;n s&aacute;ch Marketing tu&#7847;n t&#7899;i theo doanh thu t&#7915;ng k&ecirc;nh. V&igrave; doanh thu doi_tac b&#7883; t&iacute;nh th&#7845;p gi&#7843;, k&ecirc;nh n&agrave;y &#273;&#432;&#7907;c ph&acirc;n b&#7893; 21,4% ng&acirc;n s&aacute;ch thay v&igrave; con s&#7889; th&#7921;c cao h&#417;n.</p>
+  <p>Quy&#7871;t &#273;&#7883;nh sai: Marketing c&oacute; th&#7875; c&#7855;t ng&acirc;n s&aacute;ch k&ecirc;nh doi_tac v&igrave; ngh&#297; n&oacute; &#273;ang y&#7871;u, trong khi th&#7921;c ra n&oacute; v&#7851;n t&#7889;t.</p>
 </div>
 
 <script>
@@ -192,17 +192,17 @@ function show(id) {{
 }}
 </script>
 
-<h2>Bang chung cu loi don_vi</h2>
+<h2>B&#7857;ng ch&#7913;ng l&#7895;i don_vi</h2>
 <table>
-  <tr><th>Tuan</th><th>So giao dich loi</th><th>Tong so_tien (khong quy doi)</th></tr>
+  <tr><th>Ng&agrave;y</th><th>S&#7889; giao d&#7883;ch l&#7895;i</th><th>T&#7893;ng so_tien (ch&#432;a quy &#273;&#7893;i)</th></tr>
 {tr_loi}
 </table>
-<h2>Giao dich mau</h2>
+<h2>Giao d&#7883;ch m&#7851;u</h2>
 <table>
-  <tr><th>Ma giao dich</th><th>Tuan</th><th>so_tien</th><th>don_vi</th></tr>
+  <tr><th>chuyen_id</th><th>Ng&agrave;y</th><th>so_tien</th><th>don_vi</th></tr>
 {tr_mau}
 </table>
-<div class="box">Sua: <code>SUM(CASE WHEN don_vi='nghin_VND' THEN so_tien*1000 ELSE so_tien END)</code> trong <code>03_doanh_thu_theo_kenh.sql</code>.</div>
+<div class="box">S&#7917;a: <code>SUM(CASE WHEN don_vi=&#39;nghin_VND&#39; THEN so_tien*1000 ELSE so_tien END)</code> trong <code>03_doanh_thu_theo_kenh.sql</code>.</div>
 </body>
 </html>
 """
