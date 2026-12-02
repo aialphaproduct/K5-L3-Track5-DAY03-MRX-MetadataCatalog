@@ -32,9 +32,9 @@
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Thuật ngữ đủ ba thành phần | | |
-| Người duyệt đúng tầng | | |
-| Catalog có owner nghiệp vụ | | |
-| Lineage và lỗi | | |
-| Hợp đồng kiểm tra được | | |
-| Tổng | 0/100 | |
+| Thuật ngữ đủ ba thành phần | 20 | Cả hai thuật ngữ đủ sự kiện, khoảng thời gian (mốc + cửa sổ 02–29/11/2026, tuần 00:00 thứ Hai–23:59 Chủ nhật) và hệ thống nguồn. |
+| Người duyệt đúng tầng | 20 | Một chức danh "Chủ tịch Hội đồng Dữ liệu", đúng tầng cho thuật ngữ nhiều khối dùng (handout 03 mục 3). |
+| Catalog có owner nghiệp vụ | 20 | 11/11 dòng có owner là chức danh nghiệp vụ; steward và custodian tách riêng. |
+| Lineage và lỗi | 20 | 7 cạnh đều truy được về SQL 01–05 hoặc Phụ lục 3; có truy vấn và số liệu chứng minh doi_tac là lỗi, doanh_nghiep là thật. |
+| Hợp đồng kiểm tra được | 20 | Đủ 3/3: đơn vị VND, ngưỡng là số (100%, ≥99,5%, 100%), báo trước 14 ngày. |
+| Tổng | 100/100 | |
