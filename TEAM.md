@@ -40,12 +40,12 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Thanhnt-da
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi xây dựng bản ghi chuẩn (golden record) cho các thực thể bị trùng, vẽ sơ đồ lineage bằng tay cho pipeline demo, và đóng vai ghi phiếu kiểm tra nhanh trong ca 1.
+- **Điều tôi học được** — Vẽ lineage tay giúp tôi hiểu rõ từng bước dữ liệu đi qua. Khi có bản ghi trùng, tôi phải đối chiếu nguồn gốc trước khi quyết định bản nào giữ lại.
 
 ### @dungtran16042003-afk
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi giữ vai quan sát viên, chấm phiếu quan sát theo yêu cầu, dẫn ca 2, và chuẩn bị phần demo lineage cho nhóm.
+- **Điều tôi học được** — Quan sát giúp tôi thấy rõ chỗ nhóm hay bỏ sót. Lineage tự động nhanh hơn tay, nhưng người đọc vẫn phải kiểm tra bước kết nối có thật đúng không.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
