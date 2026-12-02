@@ -35,8 +35,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @hann1holic
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi chuẩn bị lời trình bày phần Tổng quan và Tình huống của ca Citigroup, đồng thời chuẩn bị câu hỏi phản biện về việc xác định báo cáo nào thực sự bị ảnh hưởng khi dữ liệu nguồn có lỗi.
+- **Điều tôi học được** — Lineage giúp tôi khoanh vùng các báo cáo cần rà soát. Để biết số liệu cuối có sai, tôi cần đối chiếu các bản ghi bị lỗi với kỳ báo cáo, bộ lọc và cách tính của từng báo cáo.
 
 ### @Thanhnt-da
 
