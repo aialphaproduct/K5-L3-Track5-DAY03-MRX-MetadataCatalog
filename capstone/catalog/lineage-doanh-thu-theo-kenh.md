@@ -41,4 +41,4 @@ Người phải được báo trước: Trưởng khối Tài chính, Steward d�
 
 ## So với lineage tự động
 
-Công cụ `lineage.py` đọc SQL nên không thấy cạnh `su_kien_ung_dung → chuyen_di`: bảng `chuyen_di` được tạo bởi đội ứng dụng bên ngoài pipeline SQL, không có file `.sql` nào trong `du-lieu/sql/` ghi cạnh đó. Lineage vẽ tay thêm cạnh này vì nhóm biết từ Phụ lục 3 của ca học; công cụ chỉ thấy những bước trong SQL.
+- Công cụ `lineage.py` đọc SQL nên không thấy cạnh `su_kien_ung_dung → chuyen_di`: bảng `chuyen_di` được tạo bởi đội ứng dụng bên ngoài pipeline SQL, không có file `.sql` nào trong `du-lieu/sql/` ghi cạnh đó. Lineage vẽ tay thêm cạnh này vì nhóm biết từ Phụ lục 3 của ca học; công cụ chỉ thấy những bước trong SQL.
