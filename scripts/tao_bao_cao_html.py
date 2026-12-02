@@ -95,11 +95,22 @@ def main() -> int:
   .v b{{display:block;font-size:19px;margin:4px 0}} .v.grn b{{color:#4ade80}} .v.red b{{color:#f87171}}
   .v span{{font-size:12px;color:#94a3b8;line-height:1.5}}
   .flow{{display:flex;align-items:center;flex-wrap:wrap;gap:0;margin:10px 0}}
-  .fn{{border:1px solid rgba(255,255,255,.14);border-radius:7px;padding:7px 11px;font-size:11px;font-weight:700;color:#94a3b8}}
-  .fn.hot{{border-color:rgba(245,158,11,.6);color:#fbbf24}} .fn.bad{{border-color:rgba(239,68,68,.5);color:#f87171}}
   .fa{{padding:0 5px;color:#475569}}
   .box{{background:rgba(99,102,241,.1);border-left:3px solid rgba(99,102,241,.55);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13px;color:#cbd5e1;margin:14px 0}}
   code{{background:rgba(0,0,0,.4);padding:1px 5px;border-radius:3px;color:#a5b4fc;font-size:12px}}
+  .fn{{border:1px solid rgba(255,255,255,.14);border-radius:7px;padding:7px 11px;font-size:11px;font-weight:700;color:#94a3b8;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s}}
+  .fn:hover{{transform:translateY(-2px);border-color:rgba(255,255,255,.35);box-shadow:0 6px 20px rgba(0,0,0,.4)}}
+  .fn small{{display:block;font-size:9px;font-weight:400;color:#64748b;margin-top:1px}}
+  .fn.hot{{border-color:rgba(245,158,11,.6);color:#fbbf24}} .fn.hot:hover{{box-shadow:0 6px 20px rgba(245,158,11,.2)}}
+  .fn.bad{{border-color:rgba(239,68,68,.5);color:#f87171}} .fn.bad:hover{{box-shadow:0 6px 20px rgba(239,68,68,.2)}}
+  .detail{{display:none;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:16px 18px;margin-top:10px}}
+  .detail b{{font-size:15px;color:#fff;display:block;margin-bottom:8px}}
+  .detail p{{font-size:12.5px;color:#94a3b8;line-height:1.6;margin-bottom:8px}}
+  .detail pre{{background:#0b0e17;border:1px solid rgba(239,68,68,.4);border-radius:7px;padding:10px 14px;font-size:12px;color:#f87171;margin:8px 0;overflow-x:auto}}
+  .detail table{{margin-top:8px}} .bad-cell{{color:#f87171!important}}
+  .dtag{{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 9px;border-radius:20px;margin-bottom:10px}}
+  .dtag.ok{{background:rgba(34,197,94,.15);color:#4ade80;border:1px solid rgba(34,197,94,.3)}}
+  .dtag.err{{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.3)}}
 </style>
 </head>
 <body>
@@ -123,15 +134,63 @@ def main() -> int:
 {tr_ns}
 </table>
 
-<h2>Duong di du lieu (lineage)</h2>
+<h2>Duong di du lieu (lineage) -- click vao tung o de xem chi tiet</h2>
 <div class="flow">
-  <div class="fn">thanh_toan (nguon)</div><span class="fa">&#8594;</span>
-  <div class="fn">stg_thanh_toan</div><span class="fa">&#8594;</span>
-  <div class="fn hot">doanh_thu_theo_kenh &#9888;</div><span class="fa">&#8594;</span>
-  <div class="fn bad">dashboard_doanh_thu</div><span class="fa">&#8594;</span>
-  <div class="fn bad">phan_bo_ngan_sach</div>
+  <div class="fn" onclick="show('d0')">thanh_toan<br><small>nguon</small></div><span class="fa">&#8594;</span>
+  <div class="fn" onclick="show('d1')">stg_thanh_toan</div><span class="fa">&#8594;</span>
+  <div class="fn hot" onclick="show('d2')">doanh_thu_theo_kenh &#9888;</div><span class="fa">&#8594;</span>
+  <div class="fn bad" onclick="show('d3')">dashboard_doanh_thu</div><span class="fa">&#8594;</span>
+  <div class="fn bad" onclick="show('d4')">phan_bo_ngan_sach</div>
 </div>
-<div class="box">Loi phat sinh tai <code>du-lieu/sql/03_doanh_thu_theo_kenh.sql</code>: cong <code>SUM(t.so_tien)</code> khong quy doi <code>nghin_VND</code>. Anh huong 4 bang, cham truc tiep ngan sach Marketing tuan sau.</div>
+
+<div class="detail" id="d0">
+  <div class="dtag ok">OK -- nguon du lieu goc</div>
+  <b>thanh_toan</b>
+  <p>Chua du lieu tho: moi chuyen xe co 1 ban ghi thanh toan. Co cot <code>so_tien</code> va <code>don_vi</code> (VND hoac nghin_VND). Bang nay khong tinh toan gi -- chi luu su kien.</p>
+  <p>Van de: 67 giao dich trong tuan 23/11 co <code>don_vi = 'nghin_VND'</code>. Day la nguon goc loi nhung loi chua phat hien o day.</p>
+  <table><tr><th>chuyen_id</th><th>so_tien</th><th>don_vi</th><th>trang_thai</th></tr>
+  <tr><td>CD004201</td><td>102</td><td class="bad-cell">nghin_VND &#9888;</td><td>thanh_cong</td></tr>
+  <tr><td>CD004205</td><td>1.250.000</td><td>VND</td><td>thanh_cong</td></tr></table>
+</div>
+
+<div class="detail" id="d1">
+  <div class="dtag ok">OK -- buoc lam sach</div>
+  <b>stg_thanh_toan</b>
+  <p>Loc chi lay giao dich <code>thanh_cong</code>, loai <code>hoan_tien</code> trong 7 ngay. Khong tinh tong, khong quy doi don vi -- sao chep nguyen <code>so_tien</code> va <code>don_vi</code> tu thanh_toan.</p>
+  <p>Vi chi sao chep, so sai 102 (dang la 102.000) di qua buoc nay nguyen ven. Loi van chua lo.</p>
+</div>
+
+<div class="detail" id="d2">
+  <div class="dtag err">LOI PHAT SINH TAI DAY</div>
+  <b>doanh_thu_theo_kenh</b>
+  <p>Day la buoc dau tien cong tong tien. File <code>du-lieu/sql/03_doanh_thu_theo_kenh.sql</code> viet:</p>
+  <pre>COALESCE(SUM(t.so_tien), 0) AS doanh_thu_vnd</pre>
+  <p>Cong thang <code>so_tien</code> cua moi hang ma khong nhin <code>don_vi</code>. So 102 (thuc ra 102.000) bi cong nhu so 102. Toan bo 67 giao dich sai gop vao lam doanh thu doi_tac tuan 23/11 thap gia 18,9%.</p>
+  <p>Sua: <code>SUM(CASE WHEN don_vi='nghin_VND' THEN so_tien*1000 ELSE so_tien END)</code></p>
+</div>
+
+<div class="detail" id="d3">
+  <div class="dtag err">BI ANH HUONG -- hien thi so sai</div>
+  <b>dashboard_doanh_thu</b>
+  <p>Doc so tong tu <code>doanh_thu_theo_kenh</code> de hien thi tren man hinh ban dieu hanh. Vi so dau vao da sai, dashboard hien thi doi_tac giam 18,9% trong khi thuc te khong giam.</p>
+  <p>Day la man hinh ban dieu hanh doc hang ngay de ra quyet dinh.</p>
+</div>
+
+<div class="detail" id="d4">
+  <div class="dtag err">BI ANH HUONG -- ngan sach sai</div>
+  <b>phan_bo_ngan_sach</b>
+  <p>Tinh ty le ngan sach Marketing tuan toi theo doanh thu tung kenh. Vi doanh thu doi_tac bi tinh thap gia, kenh nay duoc phan bo 21,4% ngan sach thay vi con so thuc cao hon.</p>
+  <p>Quyet dinh sai: Marketing co the cat ngan sach kenh doi_tac vi nghi no dang yeu, trong khi thuc ra no van tot.</p>
+</div>
+
+<script>
+function show(id) {{
+  document.querySelectorAll('.detail').forEach(el => el.style.display = 'none');
+  const el = document.getElementById(id);
+  el.style.display = 'block';
+  el.scrollIntoView({{behavior:'smooth', block:'nearest'}});
+}}
+</script>
 
 <h2>Bang chung cu loi don_vi</h2>
 <table>
