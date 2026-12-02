@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 03
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm:** MRX
+- **Lớp:** AI20K Track 5
 
 ## Thành viên và mảng trong Lab 3
 
@@ -9,8 +9,10 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | @aialphaproduct | Lưu Thanh Mỹ | 2A202603532 | Kỹ thuật | Chạy pipeline, lineage tự động, tìm lỗi dữ liệu |
+| 2 | @hann1holic | Lê Huy Anh | 2A202603786 | Nghiệp vụ | Thuật ngữ, catalog, hợp đồng |
+| 3 | @Thanhnt-da | Nguyễn Trường Thành | 2A202603512 | Nghiệp vụ | Golden record, lineage vẽ tay |
+| 4 | @dungtran16042003-afk | Nguyễn Tấn Dũng | 2A202603734 | Nghiệp vụ | Quan sát viên, phiếu chấm, demo |
 
 ## Vai trong ba ca
 
@@ -18,15 +20,30 @@ Vai đổi sau mỗi ca: **dẫn** (giữ nhịp, giữ câu hỏi), **ghi** (đ
 
 | Ca | Dẫn | Ghi | Trình bày | Phản biện |
 |---|---|---|---|---|
-| Ca 1 · PHE | | | | |
-| Ca 2 · Citigroup | | | | |
-| Ca 3 · Target Canada | | | | |
+| Ca 1 · PHE | @hann1holic | @Thanhnt-da | @dungtran16042003-afk | @aialphaproduct |
+| Ca 2 · Citigroup | @Thanhnt-da | @dungtran16042003-afk | @aialphaproduct | @hann1holic |
+| Ca 3 · Target Canada | @dungtran16042003-afk | @aialphaproduct | @hann1holic | @Thanhnt-da |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @aialphaproduct
+
+- **Phần tôi đã đóng góp**
+- **Điều tôi học được**
+
+### @hann1holic
+
+- **Phần tôi đã đóng góp**
+- **Điều tôi học được**
+
+### @Thanhnt-da
+
+- **Phần tôi đã đóng góp**
+- **Điều tôi học được**
+
+### @dungtran16042003-afk
 
 - **Phần tôi đã đóng góp**
 - **Điều tôi học được**

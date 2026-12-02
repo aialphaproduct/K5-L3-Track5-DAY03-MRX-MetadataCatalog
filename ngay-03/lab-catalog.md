@@ -2,15 +2,15 @@
 
 > Ví dụ hư cấu ở CaseCo. Ghi chép của nhóm trong giờ lab, xuất từ trang lab-ngay-3.html.
 
-**Nhóm:** ví dụ 3
+**Nhóm:** MRX (ví dụ 3)
 **Ngày:** 2026-12-02
 
 ## Phân công
 
 | Mảng | Người làm |
 | --- | --- |
-| Nghiệp vụ: thuật ngữ, catalog, golden record | |
-| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | |
+| Nghiệp vụ: thuật ngữ, catalog, golden record | @hann1holic, @Thanhnt-da, @dungtran16042003-afk |
+| Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | @aialphaproduct |
 
 ## Câu hỏi kỹ thuật
 
