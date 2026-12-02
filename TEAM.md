@@ -30,8 +30,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @aialphaproduct
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi phụ trách mảng kỹ thuật: chạy pipeline 5 bước SQL từ dữ liệu thô đến bảng phân bổ ngân sách, chạy `lineage.py --tac-dong thanh_toan` xác định 4 bảng bị ảnh hưởng, tìm và chứng minh lỗi `don_vi = 'nghin_VND'` trên 67 giao dịch kênh doi_tac tuần 23/11 (truy vấn `SELECT don_vi, COUNT(*) FROM thanh_toan GROUP BY don_vi`), viết script `tao_bao_cao_html.py` xuất báo cáo HTML có sơ đồ lineage click được và bảng chứng cứ lỗi.
+- **Điều tôi học được** — Lỗi đơn vị `nghin_VND` chỉ chiếm 23% giao dịch nhưng đủ làm doanh thu giảm giả 18,9% vì pipeline cộng thẳng `SUM(so_tien)` không nhìn cột `don_vi`. Lineage cho tôi thấy lỗi không dừng ở bảng nguồn — nó lan qua 4 bảng và chạm trực tiếp vào quyết định chia ngân sách Marketing tuần sau mà không có cảnh báo nào bật lên.
 
 ### @hann1holic
 
